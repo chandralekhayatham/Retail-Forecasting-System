@@ -1,36 +1,25 @@
-\# AI-Powered Predictive Maintenance for IoT Devices
+# Retail Forecasting System (AI-Based)
 
+This project predicts future product demand using historical sales data.
 
+## Features
+- 📊 Sales prediction using machine learning
+- 🛡 Safety stock calculation
+- 🔁 Reorder point calculation
 
-This project predicts future demand using historical data.
+## Technologies Used
+- Python
+- Pandas
+- NumPy
 
+## How to Run
+1. Install Python
+2. Run:
+   python main.py
 
-
-\## Features
-
-\- Sales prediction using AI
-
-\- Safety stock calculation
-
-\- Reorder point calculation
-
-
-
-\## Technologies Used
-
-\- Python
-
-\- Pandas
-
-\- Machine Learning
-
-
-
-\## Output
-
-\- Predicted demand
-
-\- Safety stock
-
+## Output
+- Predicted demand
+- Safety stock
+- Reorder point
 \- Reorder point
 
